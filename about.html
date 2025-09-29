@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About FitPro - Transform Your Life</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav>
+      <div class="nav-container">
+        <div class="logo" onclick="window.location.href='index.html'">
+          <i class="fas fa-dumbbell"></i>
+          <span>FitPro</span>
+        </div>
+        
+        <ul class="nav-menu" id="navLinks">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="about.html">About</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li><a class="nav-link" href="blog.html">Blog</a></li>
+          <li><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+          <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="hamburger" onclick="toggleMenu()">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Page Content -->
+  <div class="page-content">
+    <!-- Page Header -->
+    <div class="section-header">
+      <h1>About FitPro</h1>
+      <p>Where Transformation Meets Dedication</p>
+    </div>
+
+    <!-- Mission Section -->
+    <section class="about-mission">
+      <div class="container">
+        <div class="responsive-grid">
+          <div>
+            <h2>Our Mission</h2>
+            <p>At FitPro, we believe fitness is more than just physical transformation. It's about building confidence, developing discipline, and creating a lifestyle that supports your overall wellbeing.</p>
+            <p>Founded in 2015, we've helped over 5,000 clients achieve their fitness goals through personalized training, expert nutrition guidance, and unwavering support.</p>
+            <p>Our state-of-the-art facility features the latest equipment, spacious workout areas, and a welcoming community atmosphere that motivates you to push beyond your limits.</p>
+          </div>
+          <div>
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600" alt="Gym facility" style="width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="feature-grid">
+          <div class="feature-card" style="text-align: center;">
+            <div class="feature-icon"><i class="fas fa-users"></i></div>
+            <h2>5,000+</h2>
+            <p>Happy Clients</p>
+          </div>
+          <div class="feature-card" style="text-align: center;">
+            <div class="feature-icon"><i class="fas fa-award"></i></div>
+            <h2>10</h2>
+            <p>Years Experience</p>
+          </div>
+          <div class="feature-card" style="text-align: center;">
+            <div class="feature-icon"><i class="fas fa-star"></i></div>
+            <h2>4.9</h2>
+            <p>Average Rating</p>
+          </div>
+          <div class="feature-card" style="text-align: center;">
+            <div class="feature-icon"><i class="fas fa-trophy"></i></div>
+            <h2>500+</h2>
+            <p>Success Stories</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Meet Our Expert Team</h2>
+        <div class="team-grid">
+          <!-- Team Member 1 -->
+          <div class="feature-card">
+            <div style="text-align: center;"><i class="fas fa-user-circle" style="font-size: 5rem; color: var(--primary);"></i></div>
+            <h3>Sarah Johnson</h3>
+            <p style="color: var(--primary);">Head Trainer & Nutrition Specialist</p>
+            <p>With 12 years of experience in personal training and sports nutrition, Sarah has helped hundreds of clients transform their bodies and lives.</p>
+          </div>
+          <!-- Team Member 2 -->
+          <div class="feature-card">
+            <div style="text-align: center;"><i class="fas fa-user-circle" style="font-size: 5rem; color: var(--primary);"></i></div>
+            <h3>Mike Chen</h3>
+            <p style="color: var(--primary);">Strength & Conditioning Coach</p>
+            <p>Mike specializes in strength and conditioning, with a background in competitive powerlifting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Our Core Values</h2>
+        <div class="feature-grid">
+          <div class="feature-card" style="text-align: center;">💪 Passion</div>
+          <div class="feature-card" style="text-align: center;">🤝 Support</div>
+          <div class="feature-card" style="text-align: center;">📈 Progress</div>
+          <div class="feature-card" style="text-align: center;">👥 Community</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container">
+        <div style="text-align: center; padding: 3rem 2rem; background: linear-gradient(135deg, #ff6b35, #f77f00); border-radius: 20px; color: white; margin: 2rem 0;">
+          <h2>Ready to Start Your Journey?</h2>
+          <p>Join the FitPro family today and transform your life.</p>
+          <a href="contact.html" class="btn btn-primary" style="background: black; color: var(--primary); padding: 1rem 2rem; margin-top: 1rem; display: inline-block;">
+            Get Started Now <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>FitPro</span>
+                </div>
+                <p>Transform your body, transform your life. Building stronger bodies and minds since 2015.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 FitPro Training. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

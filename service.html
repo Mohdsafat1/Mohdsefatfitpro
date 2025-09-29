@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Fitness Blog - FitPro</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav>
+            <div class="nav-container">
+                <div class="logo" onclick="window.location.href='index.html'">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>FitPro</span>
+                </div>
+
+                <ul class="nav-menu" id="navLinks" aria-label="Main Navigation">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                    <li><a class="nav-link" href="service.html">Services</a></li>
+                    <li><a class="nav-link" href="schedule.html">Schedule</a></li>
+                    <li><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                    <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="hamburger" onclick="toggleMenu()" aria-hidden="true">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Services Section -->
+    <section class="services-main">
+        <div class="container">
+            <!-- Personal Training -->
+            <div class="feature-card" style="margin-bottom: 2rem;">
+                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #ff6b35, #f77f00); border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.8rem;">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 style="margin: 0; font-size: 1.8rem; color: #1a1a1a;">Personal Training</h3>
+                </div>
+
+                <p style="font-size: 1.05rem; color: #666; margin-bottom: 1.5rem; line-height: 1.7;">
+                    One-on-one sessions with our certified trainers who will create a customized workout plan based on your goals, fitness level, and schedule. Each session includes form correction, progression tracking, and motivational support.
+                </p>
+
+                <ul style="margin: 1.5rem 0; line-height: 2; list-style: none; padding: 0;">
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Customized workout programs</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Regular progress assessments</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Flexible scheduling</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Nutrition guidance included</span>
+                    </li>
+                </ul>
+
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid #f0f0f0;">
+                    <p style="margin: 0; font-size: 2rem; font-weight: 700; color: var(--primary);">$75<span style="font-size: 1rem; font-weight: 400; color: #666;">/session</span></p>
+                    <a href="contact.html" class="btn btn-primary">
+                        <span>Book Now</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Group Classes -->
+            <div class="feature-card" style="margin-bottom: 2rem;">
+                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #ff6b35, #f77f00); border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.8rem;">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 style="margin: 0; font-size: 1.8rem; color: #1a1a1a;">Group Classes</h3>
+                </div>
+
+                <p style="font-size: 1.05rem; color: #666; margin-bottom: 1.5rem; line-height: 1.7;">
+                    Join our energetic group fitness classes designed to challenge you while building community. From high-intensity interval training to yoga and strength circuits, we offer variety to keep your workouts exciting.
+                </p>
+
+                <ul style="margin: 1.5rem 0; line-height: 2; list-style: none; padding: 0;">
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">HIIT & Bootcamp</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Strength & Conditioning</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Yoga & Mobility</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Spin & Cardio Blast</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">All fitness levels welcome</span>
+                    </li>
+                </ul>
+
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid #f0f0f0;">
+                    <div>
+                        <p style="margin: 0; font-size: 2rem; font-weight: 700; color: var(--primary);">$25<span style="font-size: 1rem; font-weight: 400; color: #666;">/class</span></p>
+                        <p style="margin: 0.5rem 0 0 0; font-size: 1.1rem; font-weight: 600; color: #444;">or $150/month unlimited</p>
+                    </div>
+                    <a href="schedule.html" class="btn btn-primary">
+                        <span>View Schedule</span>
+                        <i class="fas fa-calendar-alt"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Nutrition Guidance -->
+            <div class="feature-card">
+                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #ff6b35, #f77f00); border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.8rem;">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3 style="margin: 0; font-size: 1.8rem; color: #1a1a1a;">Nutrition Guidance</h3>
+                </div>
+
+                <p style="font-size: 1.05rem; color: #666; margin-bottom: 1.5rem; line-height: 1.7;">
+                    Achieve lasting results with our comprehensive nutrition coaching. Our certified nutritionists will help you develop sustainable eating habits that fuel your workouts and support your lifestyle goals.
+                </p>
+
+                <ul style="margin: 1.5rem 0; line-height: 2; list-style: none; padding: 0;">
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Personalized meal plans</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Macro tracking education</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Recipe ideas & meal prep tips</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Supplement recommendations</span>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.1rem;"></i>
+                        <span style="color: #444;">Monthly check-ins</span>
+                    </li>
+                </ul>
+
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid #f0f0f0;">
+                    <p style="margin: 0; font-size: 2rem; font-weight: 700; color: var(--primary);">$200<span style="font-size: 1rem; font-weight: 400; color: #666;">/month</span></p>
+                    <a href="contact.html" class="btn btn-primary">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services Section -->
+    <section class="additional-services">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 3rem; color: #1a1a1a;">Additional Services</h2>
+
+            <div class="feature-grid">
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem;">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: #1a1a1a;">Body Composition Analysis</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Professional InBody scan to track muscle mass, body fat percentage, and metabolic rate</p>
+                    <p style="font-size: 1.3rem; font-weight: 700; color: var(--primary);">$50</p>
+                </div>
+
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem;">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: #1a1a1a;">Athletic Performance</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Sport-specific training to improve speed, agility, power, and endurance</p>
+                    <p style="font-size: 1.3rem; font-weight: 700; color: var(--primary);">$100/session</p>
+                </div>
+
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem;">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: #1a1a1a;">Recovery & Wellness</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Massage therapy, stretching sessions, and recovery protocols</p>
+                    <p style="font-size: 1.3rem; font-weight: 700; color: var(--primary);">$80/hour</p>
+                </div>
+
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon" style="font-size: 3rem; margin-bottom: 1rem;">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: #1a1a1a;">Online Training</h3>
+                    <p style="color: #666; margin-bottom: 1rem;">Custom workout plans and virtual coaching sessions from anywhere</p>
+                    <p style="font-size: 1.3rem; font-weight: 700; color: var(--primary);">$150/month</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div style="text-align: center; padding: 3rem 2rem; background: linear-gradient(135deg, #ff6b35, #f77f00); border-radius: 20px; color: white; margin: 2rem 0;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Not Sure Which Service Is Right for You?</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.95;">Schedule a free consultation with our team to discuss your goals and find the perfect fit</p>
+                <a href="contact.html" class="btn btn-primary" style="background: rgb(6, 6, 6); color: var(--primary); padding: 1rem 2.5rem; font-size: 1.1rem; display: inline-flex; align-items: center; gap: 0.75rem;">
+                    <span>Book Free Consultation</span>
+                    <i class="fas fa-calendar-check"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>FitPro</span>
+                </div>
+                <p>Transform your body, transform your life. Building stronger bodies and minds since 2015.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('about')">About</a></li>
+                    <li><a href="#" onclick="showPage('services')">Services</a></li>
+                    <li><a href="#" onclick="showPage('schedule')">Schedule</a></li>
+                    <li><a href="#" onclick="showPage('blog')">Blog</a></li>
+                    <li><a href="#" onclick="showPage('testimonials')">Testimonials</a></li>
+                    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+                    <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 FitPro Training. All rights reserved.</p>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
